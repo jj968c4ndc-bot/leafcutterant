@@ -638,7 +638,7 @@ export default function App() {
         background: "#000",
         color: "#f5f5f5",
         padding: 20,
-        fontFamily: '"IBM Plex Mono", monospace',
+        fontFamily: '"VHS Gothic", monospace',
         boxSizing: "border-box",
       }}
     >
