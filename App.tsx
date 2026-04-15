@@ -474,7 +474,7 @@ const inputStyle: React.CSSProperties = {
   background: "#000",
   color: "#fff",
   fontSize: 14,
-  fontFamily: '"Courier New", monospace',
+  fontFamily: '"IBM Plex Mono", monospace',
   outline: "none",
 }
 
@@ -500,7 +500,7 @@ const buttonStyle: React.CSSProperties = {
   textTransform: "uppercase",
   fontWeight: 700,
   cursor: "pointer",
-  fontFamily: '"Courier New", monospace',
+  fontFamily: '"IBM Plex Mono", monospace',
   fontSize: 14,
 }
 
@@ -638,7 +638,7 @@ export default function App() {
         background: "#000",
         color: "#f5f5f5",
         padding: 20,
-        fontFamily: '"Courier New", monospace',
+        fontFamily: '"IBM Plex Mono", monospace',
         boxSizing: "border-box",
       }}
     >
